@@ -15,8 +15,8 @@
             "id": 203406425,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-19T14:27:20Z",
-            "open_issues": 254,
+            "last_commit": "2026-11-21T14:51:15Z",
+            "open_issues": 252,
             "owner": "beefytech",
             "repo": "Beef",
             "stars": 2879,
@@ -394,7 +394,7 @@
                     "open_issues": 3,
                     "owner": "MaddyThorson",
                     "repo": "StrawberryBF",
-                    "stars": 107,
+                    "stars": 108,
                     "topics": [
                       "beef",
                       "beef-language",
@@ -539,7 +539,7 @@
                     "open_issues": 121,
                     "owner": "jarikomppa",
                     "repo": "soloud",
-                    "stars": 2198,
+                    "stars": 2199,
                     "topics": [
                       "audio",
                       "blitzmax",
@@ -633,11 +633,11 @@
                         "id": 3925242,
                         "language": "C++",
                         "license": "BSD-2-Clause",
-                        "last_commit": "2026-11-21T02:25:30Z",
+                        "last_commit": "2026-11-21T07:51:12Z",
                         "open_issues": 65,
                         "owner": "bkaradzic",
                         "repo": "bgfx",
-                        "stars": 17653,
+                        "stars": 17655,
                         "topics": [
                           "d3d11",
                           "d3d12",
@@ -789,11 +789,11 @@
                         "id": 97212490,
                         "language": "C",
                         "license": "Zlib",
-                        "last_commit": "2026-11-19T19:56:24Z",
-                        "open_issues": 130,
+                        "last_commit": "2026-11-21T15:38:49Z",
+                        "open_issues": 129,
                         "owner": "floooh",
                         "repo": "sokol",
-                        "stars": 10450,
+                        "stars": 10452,
                         "topics": []
                       },
                       "first_seen": "2026-10-10T02:24:52.035Z"
@@ -950,7 +950,7 @@
                         "open_issues": 170,
                         "owner": "google",
                         "repo": "shaderc",
-                        "stars": 2200,
+                        "stars": 2201,
                         "topics": [
                           "compiler",
                           "glsl",
@@ -1846,7 +1846,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-21T04:01:41.954Z",
+    "last_updated": "2026-11-22T03:16:36.712Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Beef framework, libraries and resources",
