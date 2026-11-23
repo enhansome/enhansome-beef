@@ -19,7 +19,7 @@
             "open_issues": 252,
             "owner": "beefytech",
             "repo": "Beef",
-            "stars": 2879,
+            "stars": 2880,
             "topics": [
               "beef-language",
               "compiler",
@@ -421,7 +421,7 @@
                     "open_issues": 1,
                     "owner": "rootbeerking",
                     "repo": "Tilengine-Beef",
-                    "stars": 9,
+                    "stars": 10,
                     "topics": [
                       "beef",
                       "beef-language",
@@ -633,11 +633,11 @@
                         "id": 3925242,
                         "language": "C++",
                         "license": "BSD-2-Clause",
-                        "last_commit": "2026-11-21T07:51:12Z",
-                        "open_issues": 65,
+                        "last_commit": "2026-11-23T02:41:54Z",
+                        "open_issues": 68,
                         "owner": "bkaradzic",
                         "repo": "bgfx",
-                        "stars": 17655,
+                        "stars": 17659,
                         "topics": [
                           "d3d11",
                           "d3d12",
@@ -790,10 +790,10 @@
                         "language": "C",
                         "license": "Zlib",
                         "last_commit": "2026-11-21T15:38:49Z",
-                        "open_issues": 129,
+                        "open_issues": 128,
                         "owner": "floooh",
                         "repo": "sokol",
-                        "stars": 10452,
+                        "stars": 10454,
                         "topics": []
                       },
                       "first_seen": "2026-10-10T02:24:52.035Z"
@@ -899,7 +899,7 @@
                         "language": "C++",
                         "license": "NOASSERTION",
                         "last_commit": "2026-11-21T01:14:30Z",
-                        "open_issues": 784,
+                        "open_issues": 785,
                         "owner": "microsoft",
                         "repo": "DirectXShaderCompiler",
                         "stars": 3701,
@@ -1846,7 +1846,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T03:16:36.712Z",
+    "last_updated": "2026-11-23T03:46:45.436Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Beef framework, libraries and resources",
