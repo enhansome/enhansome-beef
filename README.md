@@ -4,7 +4,7 @@
 
 A curated list of awesome Beef frameworks, libraries and resources.
 
-Inspired by [awesome-python](https://github.com/vinta/awesome-python) ⭐ 336,511 | 🐛 22 | 🌐 Python | 📅 2026-11-17.
+Inspired by [awesome-python](https://github.com/vinta/awesome-python) ⭐ 336,768 | 🐛 23 | 🌐 Python | 📅 2026-11-17.
 
 # Summary
 
@@ -51,7 +51,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python) ⭐ 336,51
 
 *The official documentation and resource for the Beef programming language.*
 
-* [Official repository](https://github.com/beefytech/Beef) ⭐ 2,880 | 🐛 252 | 🌐 C++ | 📅 2026-11-21 - Repository hosting the language and its associated IDE.
+* [Official repository](https://github.com/beefytech/Beef) ⭐ 2,881 | 🐛 252 | 🌐 C++ | 📅 2026-11-23 - Repository hosting the language and its associated IDE.
 * [Official website](https://beeflang.org) - Official website of the Beef programming language.
 * [Official documentation](https://beeflang.org/docs) - Official documentation explaining how the language works and its philosophy.
 * [Corelib documentation](https://www.beeflang.org/docs/doxygen/corlib/html/index.html) - Auto generated documentation for the core library.
@@ -135,18 +135,18 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python) ⭐ 336,51
 * [Opengl-beef](https://github.com/MineGame159/opengl-beef) ⭐ 18 | 🐛 1 | 🌐 C# | 📅 2020-06-08 - OpenGL loader for Beef.
 * [Glfw-beef](https://github.com/MineGame159/glfw-beef) ⭐ 16 | 🐛 0 | 🌐 Beef | 📅 2023-01-24 - Beef wrapper library for GLFW.
 * [BGFX-beef](https://github.com/jazzbre/bgfx-beef) ⭐ 12 | 🐛 0 | 🌐 Beef | 📅 2025-08-17 - A Cross-platform, graphics API agnostic, "Bring Your Own Engine/Framework" style rendering library.
-  * [Also linked in the official BGFX repository.](https://github.com/bkaradzic/bgfx/tree/master/bindings/bf) ⭐ 17,659 | 🐛 68 | 🌐 C++ | 📅 2026-11-23
+  * [Also linked in the official BGFX repository.](https://github.com/bkaradzic/bgfx/tree/master/bindings/bf) ⭐ 17,663 | 🐛 67 | 🌐 C++ | 📅 2026-11-24
 * [Box2D-beef](https://github.com/jazzbre/box2d-beef) ⭐ 11 | 🐛 0 | 🌐 Beef | 📅 2025-03-20 - 2D physics engine for games.
+* [SDL3-Beef](https://github.com/Booklordofthedings/SDL3-Beef) ⭐ 11 | 🐛 1 | 🌐 Beef | 📅 2025-06-02 - A binding for SDL3 to Beef, trying to be as close to the original interface as possible.
 * [Bulkan](https://github.com/jayrulez/Bulkan) ⭐ 10 | 🐛 0 | 🌐 Beef | 📅 2026-03-12 - Low level Vulkan bindings.
-* [SDL3-Beef](https://github.com/Booklordofthedings/SDL3-Beef) ⭐ 10 | 🐛 1 | 🌐 Beef | 📅 2025-06-02 - A binding for SDL3 to Beef, trying to be as close to the original interface as possible.
 * [directx-beef](https://github.com/aharabada/directx-beef) ⭐ 9 | 🐛 0 | 🌐 Beef | 📅 2026-08-16 - Beef wrapper library for Direct3D 11.
-* [sokol-beef](https://github.com/kochol/sokol-beef) ⭐ 6 | 🐛 0 | 🌐 C | 📅 2022-07-01 - Auto generated library for sokol headers.
-  * [sokol](https://github.com/floooh/sokol) ⭐ 10,454 | 🐛 128 | 🌐 C | 📅 2026-11-21
+* [sokol-beef](https://github.com/kochol/sokol-beef) ⭐ 7 | 🐛 0 | 🌐 C | 📅 2022-07-01 - Auto generated library for sokol headers.
+  * [sokol](https://github.com/floooh/sokol) ⭐ 10,460 | 🐛 128 | 🌐 C | 📅 2026-11-21
 * [SDL2-beef](https://github.com/jazzbre/sdl2-beef) ⭐ 4 | 🐛 0 | 🌐 C | 📅 2025-03-20 - SDL2 Wrapper, synced with SDL2 shipped with Beef.
 * [WGPU-beef](https://github.com/MineGame159/wgpu-beef) ⭐ 4 | 🐛 0 | 🌐 Beef | 📅 2023-07-19 - Beef wrapper library for WGPU (more specifically wgpu-native).
 * [Chipmunk2D-beef](https://github.com/jazzbre/Chipmunk2D-beef) ⭐ 3 | 🐛 0 | 🌐 Beef | 📅 2025-03-20 - A simple, lightweight, fast and portable 2D rigid body physics library.
 * [Dxc-Beef](https://github.com/jayrulez/Dxc-Beef) ⭐ 3 | 🐛 0 | 🌐 Beef | 📅 2026-03-25 - DirectXShaderCompiler bindings.
-  * [DirectXShaderCompiler](https://github.com/microsoft/DirectXShaderCompiler) ⭐ 3,701 | 🐛 785 | 🌐 C++ | 📅 2026-11-21
+  * [DirectXShaderCompiler](https://github.com/microsoft/DirectXShaderCompiler) ⭐ 3,702 | 🐛 785 | 🌐 C++ | 📅 2026-11-24
 * [Shaderc-beef](https://github.com/MineGame159/shaderc-beef) ⭐ 1 | 🐛 0 | 🌐 Beef | 📅 2023-01-12 - A Beef wrapper library for Shaderc.
   * [Shaderc](https://github.com/google/shaderc) ⭐ 2,201 | 🐛 170 | 🌐 C++ | 📅 2026-11-13
 * [SPIRV-Cross-Beef](https://github.com/jayrulez/SPIRV-Cross-Beef) ⭐ 1 | 🐛 0 | 🌐 Beef | 📅 2025-11-02 - SPIRV-Cross bindings.
@@ -211,7 +211,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python) ⭐ 336,51
 
 *Networking related libraries*
 
-* [Beef-Net](https://github.com/thibmo/Beef-Net) ⭐ 8 | 🐛 1 | 🌐 Beef | 📅 2022-09-02 - BeefLang networking library, based on lNet.
+* [Beef-Net](https://github.com/thibmo/Beef-Net) ⭐ 9 | 🐛 1 | 🌐 Beef | 📅 2022-09-02 - BeefLang networking library, based on lNet.
 
 ## Scripting Engines
 
@@ -265,6 +265,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python) ⭐ 336,51
 
 * [Hyperspin](https://store.steampowered.com/app/4746250/Hyperspin/) - Hyperspin is an experimental rhythm game where you control a circle that spins on a circle, and you tap circles. There are lots of circles.
 * [Penny's Big Breakaway](https://www.nintendo.com/us/store/products/pennys-big-breakaway-switch/) - A kinetic 3D-platformer bursting with innovative gameplay! For the Nintendo Switch
+* [Super Beefit](https://store.steampowered.com/app/4003270/Super_Beefit/) - Help Beefit brave perilous lands and cavernous depths to rescue his bovine love in this tight, precision platformer with responsive controls, and skill-based gameplay.
 
 # Contributing
 
@@ -274,4 +275,4 @@ I will keep some pull requests open if I'm not sure whether those libraries are 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-23._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._
