@@ -19,7 +19,7 @@
             "open_issues": 255,
             "owner": "beefytech",
             "repo": "Beef",
-            "stars": 2881,
+            "stars": 2882,
             "topics": [
               "beef-language",
               "compiler",
@@ -634,10 +634,10 @@
                         "language": "C++",
                         "license": "BSD-2-Clause",
                         "last_commit": "2026-11-24T17:21:18Z",
-                        "open_issues": 66,
+                        "open_issues": 67,
                         "owner": "bkaradzic",
                         "repo": "bgfx",
-                        "stars": 17666,
+                        "stars": 17671,
                         "topics": [
                           "d3d11",
                           "d3d12",
@@ -790,10 +790,10 @@
                         "language": "C",
                         "license": "Zlib",
                         "last_commit": "2026-11-24T19:40:48Z",
-                        "open_issues": 128,
+                        "open_issues": 126,
                         "owner": "floooh",
                         "repo": "sokol",
-                        "stars": 10463,
+                        "stars": 10466,
                         "topics": []
                       },
                       "first_seen": "2026-10-10T02:24:52.035Z"
@@ -898,11 +898,11 @@
                         "id": 75787966,
                         "language": "C++",
                         "license": "NOASSERTION",
-                        "last_commit": "2026-11-24T19:02:30Z",
-                        "open_issues": 786,
+                        "last_commit": "2026-11-25T23:17:57Z",
+                        "open_issues": 784,
                         "owner": "microsoft",
                         "repo": "DirectXShaderCompiler",
-                        "stars": 3703,
+                        "stars": 3705,
                         "topics": [
                           "directx-shader-compiler",
                           "dxil",
@@ -947,10 +947,10 @@
                         "language": "C++",
                         "license": "NOASSERTION",
                         "last_commit": "2026-11-13T20:07:42Z",
-                        "open_issues": 169,
+                        "open_issues": 170,
                         "owner": "google",
                         "repo": "shaderc",
-                        "stars": 2201,
+                        "stars": 2202,
                         "topics": [
                           "compiler",
                           "glsl",
@@ -1846,7 +1846,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T05:29:03.710Z",
+    "last_updated": "2026-11-26T05:10:00.987Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Beef framework, libraries and resources",
