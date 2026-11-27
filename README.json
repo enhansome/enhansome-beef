@@ -19,7 +19,7 @@
             "open_issues": 255,
             "owner": "beefytech",
             "repo": "Beef",
-            "stars": 2882,
+            "stars": 2883,
             "topics": [
               "beef-language",
               "compiler",
@@ -539,7 +539,7 @@
                     "open_issues": 121,
                     "owner": "jarikomppa",
                     "repo": "soloud",
-                    "stars": 2199,
+                    "stars": 2200,
                     "topics": [
                       "audio",
                       "blitzmax",
@@ -637,7 +637,7 @@
                         "open_issues": 67,
                         "owner": "bkaradzic",
                         "repo": "bgfx",
-                        "stars": 17671,
+                        "stars": 17675,
                         "topics": [
                           "d3d11",
                           "d3d12",
@@ -700,35 +700,6 @@
                 },
                 {
                   "node_type": "item",
-                  "title": "SDL3-Beef",
-                  "description": "A binding for SDL3 to Beef, trying to be as close to the original interface as possible.",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "A Beef binding for SDL3",
-                    "homepage": null,
-                    "id": 876613410,
-                    "language": "Beef",
-                    "license": "MIT",
-                    "last_commit": "2025-06-02T09:47:24Z",
-                    "open_issues": 1,
-                    "owner": "Booklordofthedings",
-                    "repo": "SDL3-Beef",
-                    "stars": 11,
-                    "topics": [
-                      "beef",
-                      "beef-programming-language",
-                      "beeflang",
-                      "gamedev",
-                      "gamedev-library",
-                      "sdl",
-                      "sdl3"
-                    ]
-                  },
-                  "first_seen": "2026-08-28T06:57:29.877Z"
-                },
-                {
-                  "node_type": "item",
                   "title": "Bulkan",
                   "description": "Low level Vulkan bindings.",
                   "children": [],
@@ -745,6 +716,35 @@
                     "repo": "Bulkan",
                     "stars": 10,
                     "topics": []
+                  },
+                  "first_seen": "2026-08-28T06:57:29.877Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "SDL3-Beef",
+                  "description": "A binding for SDL3 to Beef, trying to be as close to the original interface as possible.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "A Beef binding for SDL3",
+                    "homepage": null,
+                    "id": 876613410,
+                    "language": "Beef",
+                    "license": "MIT",
+                    "last_commit": "2025-06-02T09:47:24Z",
+                    "open_issues": 1,
+                    "owner": "Booklordofthedings",
+                    "repo": "SDL3-Beef",
+                    "stars": 10,
+                    "topics": [
+                      "beef",
+                      "beef-programming-language",
+                      "beeflang",
+                      "gamedev",
+                      "gamedev-library",
+                      "sdl",
+                      "sdl3"
+                    ]
                   },
                   "first_seen": "2026-08-28T06:57:29.877Z"
                 },
@@ -789,11 +789,11 @@
                         "id": 97212490,
                         "language": "C",
                         "license": "Zlib",
-                        "last_commit": "2026-11-24T19:40:48Z",
+                        "last_commit": "2026-11-26T19:00:17Z",
                         "open_issues": 126,
                         "owner": "floooh",
                         "repo": "sokol",
-                        "stars": 10466,
+                        "stars": 10465,
                         "topics": []
                       },
                       "first_seen": "2026-10-10T02:24:52.035Z"
@@ -898,11 +898,11 @@
                         "id": 75787966,
                         "language": "C++",
                         "license": "NOASSERTION",
-                        "last_commit": "2026-11-25T23:17:57Z",
-                        "open_issues": 784,
+                        "last_commit": "2026-11-26T17:31:43Z",
+                        "open_issues": 788,
                         "owner": "microsoft",
                         "repo": "DirectXShaderCompiler",
-                        "stars": 3705,
+                        "stars": 3706,
                         "topics": [
                           "directx-shader-compiler",
                           "dxil",
@@ -946,7 +946,7 @@
                         "id": 40277133,
                         "language": "C++",
                         "license": "NOASSERTION",
-                        "last_commit": "2026-11-13T20:07:42Z",
+                        "last_commit": "2026-11-26T19:46:42Z",
                         "open_issues": 170,
                         "owner": "google",
                         "repo": "shaderc",
@@ -1416,7 +1416,7 @@
                 "open_issues": 1,
                 "owner": "LauraRozier",
                 "repo": "Beef-Net",
-                "stars": 9,
+                "stars": 8,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:29.877Z"
@@ -1741,6 +1741,48 @@
             },
             {
               "node_type": "item",
+              "title": "Cowppuccin",
+              "description": "Catppuccin based theme",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The four variants of the catppuccin theme made for the Beef IDE.",
+                "homepage": null,
+                "id": 1473618600,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-26T22:03:29Z",
+                "open_issues": 0,
+                "owner": "RogueMacro",
+                "repo": "cowppuccin",
+                "stars": 2,
+                "topics": []
+              },
+              "first_seen": "2026-11-27T05:08:07.182Z"
+            },
+            {
+              "node_type": "item",
+              "title": "GithubDark",
+              "description": "Adapted Github Dark theme",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Github Dark theme for Beef IDE",
+                "homepage": null,
+                "id": 672638086,
+                "language": null,
+                "license": null,
+                "last_commit": "2023-07-30T20:06:02Z",
+                "open_issues": 0,
+                "owner": "RogueMacro",
+                "repo": "beef-theme-github-dark",
+                "stars": 2,
+                "topics": []
+              },
+              "first_seen": "2026-11-27T05:08:07.182Z"
+            },
+            {
+              "node_type": "item",
               "title": "SimplyLight",
               "description": "Simple Visual Studio -esque light theme.",
               "children": [],
@@ -1846,7 +1888,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T05:10:00.987Z",
+    "last_updated": "2026-11-27T05:08:07.182Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Beef framework, libraries and resources",
@@ -1854,7 +1896,7 @@
       "id": 260760825,
       "language": "HTML",
       "license": "NOASSERTION",
-      "last_commit": "2026-11-23T13:09:44Z",
+      "last_commit": "2026-11-27T04:19:06Z",
       "open_issues": 0,
       "owner": "Jonathan-Racaud",
       "repo": "awesome-beef",
@@ -1866,7 +1908,7 @@
         "beef-programming-language"
       ]
     },
-    "original_repository_sha": "f22e5c25087fdeaea6adf1749f0d09fd9da7c188",
+    "original_repository_sha": "6c7cacb1044ceca0c8ce94d35ddf778fe3fb6ae4",
     "enhanced_repository": "enhansome/enhansome-beef",
     "enhanced_repository_description": null,
     "title": "Awesome Beef with stars"
