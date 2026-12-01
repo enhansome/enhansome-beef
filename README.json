@@ -15,11 +15,11 @@
             "id": 203406425,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T16:05:45Z",
-            "open_issues": 252,
+            "last_commit": "2026-12-01T11:29:05Z",
+            "open_issues": 251,
             "owner": "beefytech",
             "repo": "Beef",
-            "stars": 2883,
+            "stars": 2884,
             "topics": [
               "beef-language",
               "compiler",
@@ -637,7 +637,7 @@
                         "open_issues": 69,
                         "owner": "bkaradzic",
                         "repo": "bgfx",
-                        "stars": 17685,
+                        "stars": 17688,
                         "topics": [
                           "d3d11",
                           "d3d12",
@@ -790,10 +790,10 @@
                         "language": "C",
                         "license": "Zlib",
                         "last_commit": "2026-11-26T19:00:17Z",
-                        "open_issues": 127,
+                        "open_issues": 130,
                         "owner": "floooh",
                         "repo": "sokol",
-                        "stars": 10472,
+                        "stars": 10479,
                         "topics": []
                       },
                       "first_seen": "2026-10-10T02:24:52.035Z"
@@ -898,11 +898,11 @@
                         "id": 75787966,
                         "language": "C++",
                         "license": "NOASSERTION",
-                        "last_commit": "2026-11-26T17:31:43Z",
-                        "open_issues": 789,
+                        "last_commit": "2026-12-01T00:36:12Z",
+                        "open_issues": 785,
                         "owner": "microsoft",
                         "repo": "DirectXShaderCompiler",
-                        "stars": 3709,
+                        "stars": 3713,
                         "topics": [
                           "directx-shader-compiler",
                           "dxil",
@@ -950,7 +950,7 @@
                         "open_issues": 170,
                         "owner": "google",
                         "repo": "shaderc",
-                        "stars": 2205,
+                        "stars": 2206,
                         "topics": [
                           "compiler",
                           "glsl",
@@ -1888,7 +1888,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:17:39.947Z",
+    "last_updated": "2026-12-01T11:54:48.810Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Beef framework, libraries and resources",
@@ -1896,7 +1896,7 @@
       "id": 260760825,
       "language": "HTML",
       "license": "NOASSERTION",
-      "last_commit": "2026-11-27T04:19:06Z",
+      "last_commit": "2026-11-30T12:29:38Z",
       "open_issues": 0,
       "owner": "Jonathan-Racaud",
       "repo": "awesome-beef",
@@ -1908,7 +1908,7 @@
         "beef-programming-language"
       ]
     },
-    "original_repository_sha": "6c7cacb1044ceca0c8ce94d35ddf778fe3fb6ae4",
+    "original_repository_sha": "f2308804aa01884fb8284579ca6df78ae9f81f7a",
     "enhanced_repository": "enhansome/enhansome-beef",
     "enhanced_repository_description": null,
     "title": "Awesome Beef with stars"
